@@ -7,13 +7,13 @@
    ================================================================ */
 'use strict';
 
-document.querySelectorAll('.nav__logo').forEach(link => link.href = 'elloling.html');
+document.querySelectorAll('.nav__logo').forEach(link => link.href = 'index.html');
 document.querySelectorAll('.nav__links').forEach(list => {
-    list.innerHTML = '<li><a href="elloling.html#services">Services</a></li><li><a href="about.html">About</a></li><li><a href="amc.html">AMC</a></li><li><a href="shop.html">Shop</a></li><li><a href="contact.html">Contact</a></li>';
+    list.innerHTML = '<li><a href="index.html#products">Products</a></li><li><a href="about.html">About</a></li><li><a href="amc.html">AMC</a></li><li><a href="shop.html">Shop</a></li><li><a href="contact.html">Contact</a></li>';
 });
 document.querySelectorAll('.nav__actions').forEach(actions => actions.remove());
 document.querySelectorAll('.nav__mobile').forEach(menu => {
-    menu.innerHTML = '<a href="elloling.html#services">Services</a><a href="about.html">About</a><a href="amc.html">AMC</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a>';
+    menu.innerHTML = '<a href="index.html#products">Products</a><a href="about.html">About</a><a href="amc.html">AMC</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a>';
 });
 
 /* Keep one complete, consistent footer across every page. */
@@ -24,11 +24,11 @@ document.querySelectorAll('footer').forEach(footer => {
         <div class="container">
             <div class="site-footer__top">
                 <div class="site-footer__brand">
-                    <a href="elloling.html" class="site-footer__logo">
+                    <a href="index.html" class="site-footer__logo">
                         <img src="favicon-32x32.png" alt="ELLOLING"/>
                         <span>ELLOLING</span>
                     </a>
-                    <p>Product development, startup operations and technology support for growing businesses—all through one accountable team.</p>
+                    <p>Billing software, support ticketing and IT maintenance from Chennai.</p>
                     <div class="site-footer__founder">
                         <img src="founder-akash.jpg" alt="Akash Bill Bright"/>
                         <div><strong>Follow the founder</strong><span>Akash Bill Bright</span></div>
@@ -42,8 +42,8 @@ document.querySelectorAll('footer').forEach(footer => {
                         </a>
                     </div>
                 </div>
-                <div class="site-footer__col"><h5>Services</h5><a href="web-development.html">Software Development</a><a href="amc.html">AMC for Startups &amp; Businesses</a><a href="https://forms.gle/r56nBCRihavSxt9x7" target="_blank" rel="noopener" data-service-track="business_consulting_footer">Business Consulting</a></div>
-                <div class="site-footer__col"><h5>Company</h5><a href="index.html">Bright Group divisions</a><a href="about.html">About ELLOLING</a><a href="portfolio.html">Business Case Studies</a><a href="blog.html">Software Insights</a><a href="shop.html">Shop</a><a href="support.html">Support</a></div>
+                <div class="site-footer__col"><h5>Products & support</h5><a href="billingsys.html">BillingSys</a><a href="brightdesk.html">BrightDesk</a><a href="amc.html">IT maintenance</a></div>
+                <div class="site-footer__col"><h5>Company</h5><a href="group.html">Bright Group divisions</a><a href="about.html">About ELLOLING</a><a href="portfolio.html">Business Case Studies</a><a href="blog.html">Software Insights</a><a href="shop.html">Shop</a><a href="support.html">Support</a></div>
                 <div class="site-footer__col site-footer__contact"><h5>Start a Conversation</h5><a href="tel:+917305792178">+91 73057 92178</a><a href="mailto:sales@elloling.com">sales@elloling.com</a><a href="https://maps.app.goo.gl/Cm6SBv73KztvQRje7" target="_blank" rel="noopener">Read our Google reviews →</a><p>Chennai, Tamil Nadu<br/>Tuesday–Saturday<br/>10:30 AM–8:30 PM</p><a href="contact.html" class="site-footer__cta">Contact ELLOLING →</a></div>
             </div>
             <div class="site-footer__bottom"><span>© 2026 ELLOLING Corporation. All rights reserved. · <a href="privacy.html">Privacy</a></span><span>Built in Chennai for businesses everywhere.</span></div>

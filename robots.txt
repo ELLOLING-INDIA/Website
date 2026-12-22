@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://elloling.com/sitemap.xml
+Sitemap: https://elloling-india.github.io/Website/sitemap.xml
