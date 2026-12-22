@@ -37,14 +37,14 @@ document.querySelectorAll('footer').forEach(footer => {
                         <a href="https://in.linkedin.com/in/akash-bill-bright" target="_blank" rel="noopener" aria-label="Akash Bill Bright on LinkedIn" title="LinkedIn">
                             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.3H3.2V21h3.3V8.3ZM4.8 3A1.9 1.9 0 1 0 4.8 6.8 1.9 1.9 0 0 0 4.8 3ZM21 13.7c0-3.8-2-5.6-4.7-5.6-2.2 0-3.1 1.2-3.7 2v-1.8H9.3V21h3.3v-6.3c0-1.7.3-3.3 2.4-3.3 2 0 2.1 1.9 2.1 3.4V21H21v-7.3Z" fill="currentColor"/></svg>
                         </a>
-                        <a href="https://wa.me/917305792178" target="_blank" rel="noopener" aria-label="Contact Akash Bill Bright on WhatsApp" title="WhatsApp">
+                        <a href="https://wa.me/919444464674" target="_blank" rel="noopener" aria-label="Contact Akash Bill Bright on WhatsApp" title="WhatsApp">
                             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.7a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4A8 8 0 1 1 20 11.7Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8.3c.3-.5.6-.5.9-.1l1 1.7c.2.3.1.6-.2.9l-.6.6c.7 1.4 1.7 2.4 3.1 3l.6-.7c.2-.3.5-.4.9-.2l1.7.8c.4.2.4.6.2.9-.5.8-1.3 1.4-2.2 1.3-3.5-.4-6.3-3.1-6.8-6.5-.1-.7.5-1.4 1.4-1.7Z" fill="currentColor"/></svg>
                         </a>
                     </div>
                 </div>
                 <div class="site-footer__col"><h5>Products & support</h5><a href="billingsys.html">BillingSys</a><a href="brightdesk.html">BrightDesk</a><a href="amc.html">IT maintenance</a></div>
                 <div class="site-footer__col"><h5>Company</h5><a href="group.html">Bright Group divisions</a><a href="about.html">About ELLOLING</a><a href="portfolio.html">Business Case Studies</a><a href="blog.html">Software Insights</a><a href="shop.html">Shop</a><a href="support.html">Support</a></div>
-                <div class="site-footer__col site-footer__contact"><h5>Start a Conversation</h5><a href="tel:+917305792178">+91 73057 92178</a><a href="mailto:sales@elloling.com">sales@elloling.com</a><a href="https://maps.app.goo.gl/Cm6SBv73KztvQRje7" target="_blank" rel="noopener">Read our Google reviews →</a><p>Chennai, Tamil Nadu<br/>Tuesday–Saturday<br/>10:30 AM–8:30 PM</p><a href="contact.html" class="site-footer__cta">Contact ELLOLING →</a></div>
+                <div class="site-footer__col site-footer__contact"><h5>Sales</h5><a href="tel:+919444464674">+91 94444 64674</a><a href="tel:+917305792178">+91 73057 92178</a><a href="mailto:sales@elloling.com">sales@elloling.com</a><a href="https://maps.app.goo.gl/Cm6SBv73KztvQRje7" target="_blank" rel="noopener">Read our Google reviews →</a><p>Chennai, Tamil Nadu<br/>Tuesday–Saturday<br/>10:30 AM–8:30 PM</p><a href="contact.html" class="site-footer__cta">Contact ELLOLING →</a></div>
             </div>
             <div class="site-footer__bottom"><span>© 2026 ELLOLING Corporation. All rights reserved. · <a href="privacy.html">Privacy</a></span><span>Built in Chennai for businesses everywhere.</span></div>
         </div>`;

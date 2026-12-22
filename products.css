@@ -98,3 +98,18 @@ form input,select,textarea{display:block;width:100%;padding:13px;border-radius:6
 .row{line-height:8cqw}.status{left:-3cqw}.paper{padding-bottom:8cqw}
 }
 @media(max-width:390px){.actions{gap:16px}.btn,.link{font-size:14px}.wrap{width:92%}.label{letter-spacing:1px}.foot>div{font-size:14px}}
+.sales{display:grid;gap:12px;margin-top:28px;padding:22px 24px;background:#f7f7f8;border-left:3px solid var(--red);border-radius:0 12px 12px 0;align-content:start}
+.sales a{width:fit-content;overflow-wrap:anywhere}
+.sales a[href^="tel"]{font-size:21px;font-weight:700;letter-spacing:-.04em}
+.sales a[href^="https"],#services .link{color:#b50009;font-weight:700}
+.sales a:hover,#services .link:hover{text-decoration:underline}
+#services article{display:flex;flex-direction:column}
+#services p{margin-bottom:24px}
+#services .link{margin-top:auto}
+form .split{gap:0 14px}
+form .consent{display:flex;gap:12px;font-weight:400;line-height:1.5;align-items:flex-start}
+form .consent input{width:18px;height:18px;flex:none;margin:2px 0;accent-color:var(--red)}
+.consent a{text-decoration:underline}
+form select{min-width:0;max-width:100%}
+@media(max-width:530px){nav{font-size:14px;gap:6px}form{min-width:0;padding:18px}.sales{padding:20px 14px}.hero h1{font-size:9.7vw}}
+@media(max-width:360px){nav{font-size:13px}.logo{width:130px;height:22px}}
